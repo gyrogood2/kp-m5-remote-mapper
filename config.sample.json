@@ -1,0 +1,32 @@
+{
+  "device": { "vid": "620A", "pid": "0407" },
+  "enabled": true,
+  "debug": false,
+  "capsLayer": {
+    "enabled": true,
+    "map": {
+      "51": "F1",
+      "57": "F2",
+      "45": "F3",
+      "52": "F4",
+      "54": "F5",
+      "59": "F6",
+      "55": "F7",
+      "49": "F8",
+      "4F": "F9",
+      "50": "F10",
+      "2E": "F11",
+      "08": "F12"
+    }
+  },
+  "bindings": [
+    { "name": "위(스크롤업)",   "match": "key:26", "action": { "type": "scroll", "step": 45, "maxStep": 100, "startIntervalMs": 170, "minIntervalMs": 85, "rampMs": 1100, "doubleTapAuto": true, "autoStep": 6, "autoIntervalMs": 20 } },
+    { "name": "아래(스크롤다운)", "match": "key:28", "action": { "type": "scroll", "step": -45, "maxStep": -100, "startIntervalMs": 170, "minIntervalMs": 85, "rampMs": 1100, "doubleTapAuto": true, "autoStep": 6, "autoIntervalMs": 20 } },
+    { "name": "왼쪽(이전탭)",   "match": "key:25", "action": { "type": "send", "keys": "Ctrl+Shift+Tab" } },
+    { "name": "왼쪽 길게(음성)", "match": "key:25hold", "action": { "type": "send", "keys": "Win+H", "holdMs": 600 } },
+    { "name": "오른쪽(다음탭)", "match": "key:27", "action": { "type": "send", "keys": "Ctrl+Tab" } },
+    { "name": "메뉴(우클릭)",   "match": "key:5D", "action": { "type": "mousebutton", "button": "right" } },
+    { "name": "OK(마우스)",     "match": "mouse:1", "action": { "type": "none" } },
+    { "name": "OK(키보드)",     "match": "key:0D",  "action": { "type": "none" } }
+  ]
+}

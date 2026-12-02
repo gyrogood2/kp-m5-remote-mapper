@@ -1,0 +1,22 @@
+{
+  "_설명": "2026-11-30 캡처한 620A:0407 에어마우스 리모컨의 '원본' 동작 기록. 리매퍼 도입 전 상태.",
+  "device": { "vid": "620A", "pid": "0407" },
+  "capturedAt": "2026-11-30 19:05",
+  "frontButtons": [
+    { "name": "전원",        "signal": "sys:0x0082 (HID System Control, 추정)", "stock": "PC 절전", "note": "HID System Control 컬렉션(MI_03 COL03). 캡처 중 PC가 잠들어 정확한 usage 미확인" },
+    { "name": "마이크/음성", "signal": "(없음)", "stock": "USB 오디오 마이크 활성", "note": "HID 이벤트 없음" },
+    { "name": "마우스 토글", "signal": "(없음)", "stock": "자이로 에어마우스 ON/OFF", "note": "기기 내부 동작. HID 이벤트 없음(움직임만 마우스 이동으로 나옴)" },
+    { "name": "위",          "signal": "key:0x26", "stock": "Up" },
+    { "name": "아래",        "signal": "key:0x28", "stock": "Down" },
+    { "name": "왼쪽",        "signal": "key:0x25", "stock": "Left" },
+    { "name": "오른쪽",      "signal": "key:0x27", "stock": "Right" },
+    { "name": "OK",          "signal": "key:0x0D", "stock": "Enter" },
+    { "name": "뒤로",        "signal": "consumer:0x0224", "stock": "AC Back (브라우저 뒤로)" },
+    { "name": "홈",          "signal": "consumer:0x0223", "stock": "AC Home" },
+    { "name": "메뉴",        "signal": "key:0x5D", "stock": "Apps (컨텍스트 메뉴)" },
+    { "name": "볼륨+",       "signal": "consumer:0x00E9", "stock": "Volume Up" },
+    { "name": "볼륨-",       "signal": "consumer:0x00EA", "stock": "Volume Down" }
+  ],
+  "backKeyboard": "뒷면 미니 키보드 (일반 HID 키보드로 동작)",
+  "rawCapture": ["capture-20261130.log", "capture2-20261130.log"]
+}

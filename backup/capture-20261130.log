@@ -1,0 +1,20 @@
+19:05:06.620 KEY  dev=620A:0407#HID Keyboard Device KEYDOWN vkey=0x26(Up) scan=0x48 e0
+19:05:06.804 KEY  dev=620A:0407#HID Keyboard Device KEYUP vkey=0x26(Up) scan=0x48 e0 up
+19:05:07.508 KEY  dev=620A:0407#HID Keyboard Device KEYDOWN vkey=0x28(Down) scan=0x50 e0
+19:05:07.692 KEY  dev=620A:0407#HID Keyboard Device KEYUP vkey=0x28(Down) scan=0x50 e0 up
+19:05:08.380 KEY  dev=620A:0407#HID Keyboard Device KEYDOWN vkey=0x25(Left) scan=0x4B e0
+19:05:08.588 KEY  dev=620A:0407#HID Keyboard Device KEYUP vkey=0x25(Left) scan=0x4B e0 up
+19:05:09.308 KEY  dev=620A:0407#HID Keyboard Device KEYDOWN vkey=0x27(Right) scan=0x4D e0
+19:05:09.468 KEY  dev=620A:0407#HID Keyboard Device KEYUP vkey=0x27(Right) scan=0x4D e0 up
+19:05:10.300 KEY  dev=620A:0407#HID Keyboard Device KEYDOWN vkey=0x0D(Enter) scan=0x1C
+19:05:10.468 KEY  dev=620A:0407#HID Keyboard Device KEYUP vkey=0x0D(Enter) scan=0x1C up
+19:05:11.884 HID  dev=620A:0407#HID-compliant consumer control d UP:0x000C U:0x0001 data=02 24 02
+19:05:12.076 HID  dev=620A:0407#HID-compliant consumer control d UP:0x000C U:0x0001 data=02 00 00
+19:05:14.356 HID  dev=620A:0407#HID-compliant consumer control d UP:0x000C U:0x0001 data=02 23 02
+19:05:14.540 HID  dev=620A:0407#HID-compliant consumer control d UP:0x000C U:0x0001 data=02 00 00
+19:05:27.493 KEY  dev=620A:0407#HID Keyboard Device KEYDOWN vkey=0x5D(Apps) scan=0x5D e0
+19:05:27.661 KEY  dev=620A:0407#HID Keyboard Device KEYUP vkey=0x5D(Apps) scan=0x5D e0 up
+19:05:30.101 HID  dev=620A:0407#HID-compliant consumer control d UP:0x000C U:0x0001 data=02 E9 00
+19:05:30.301 HID  dev=620A:0407#HID-compliant consumer control d UP:0x000C U:0x0001 data=02 00 00
+19:05:31.301 HID  dev=620A:0407#HID-compliant consumer control d UP:0x000C U:0x0001 data=02 EA 00
+19:05:31.493 HID  dev=620A:0407#HID-compliant consumer control d UP:0x000C U:0x0001 data=02 00 00
